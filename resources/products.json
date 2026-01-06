@@ -1,0 +1,11 @@
+[
+  {"id": 10, "title": "Star Wars: A New Hope", "genre": "Sci-Fi"},
+  {"id": 20, "title": "The Matrix", "genre": "Sci-Fi"},
+  {"id": 30, "title": "Forrest Gump", "genre": "Drama"},
+  {"id": 242, "title": "The Godfather", "genre": "Crime"},
+  {"id": 302, "title": "Pulp Fiction", "genre": "Crime"},
+  {"id": 377, "title": "The Lion King", "genre": "Animation"},
+  {"id": 51, "title": "Terminator 2", "genre": "Action"},
+  {"id": 346, "title": "Inception", "genre": "Sci-Fi"},
+  {"id": 474, "title": "Fight Club", "genre": "Drama"}
+]

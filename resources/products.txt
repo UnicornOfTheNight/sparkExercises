@@ -1,0 +1,20 @@
+1   The Shawshank Redemption
+2   The Godfather
+3   The Dark Knight
+4   The Lord of the Rings: The Return of the King
+5   Pulp Fiction
+6   Forrest Gump
+7   Inception
+8   Fight Club
+9   The Matrix
+10  The Lord of the Rings: The Fellowship of the Ring
+11  The Empire Strikes Back
+12  Interstellar
+13  Spirited Away
+14  Parasite
+15  The Green Mile
+16  Gladiator
+17  Whiplash
+18  The Social Network
+19  La La Land
+20  The Prestige
